@@ -105,8 +105,6 @@ http://localhost:5173
 
 ## 📸 Preview
 
-## 📸 Preview
-
 <img src="./webSS.png" alt="Business Card Preview" width="700">
 
 ---
